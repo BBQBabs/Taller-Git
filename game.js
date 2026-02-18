@@ -1,22 +1,22 @@
-const SecretNumber = Math.floor (Math.random()* 20) +1;
+const SecretNumber = Math.floor (Math.random()* 5) +1;
 
 let attempts;
 
 while(true) {
 
-attempts = prompt("ingresa un numero del 1 al 20 plox"); 
+attempts = prompt("ingresa un numero del 1 al 5 para empezar el juego cole"); 
 if(attempts == SecretNumber)
     { 
-        console.log("Acertaste, el numero es correcto");
+        console.log("Eche pero que pelado tan pilo");
         break;
     }
     else if(attempts < SecretNumber) 
     { 
-        console.log("Sigue intentando")
+        console.log("Nombe papi tas lejos")
     }
     else if (attempts> SecretNumber)
     { 
-        console.log("Ya casi le atinas ")
+        console.log("Ñerda te falta un pelo e' burra")
     }
     
 }
